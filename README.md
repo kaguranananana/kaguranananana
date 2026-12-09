@@ -10,9 +10,9 @@
 
 群聊智能检索与分析工具。基于 Python、FastAPI 和 OpenAI Agents SDK，结合全文检索、语义检索与 Agent 工具调用，从历史聊天记录中查找信息、整理讨论，并提供可回溯的消息来源。
 
-### [Lottery](https://github.com/kaguranananana/lottery)
+### [PerkFlow](https://github.com/kaguranananana/perkflow)
 
-基于 Java、Spring Boot、Redis、MySQL 和 RocketMQ 的抽奖系统，包含库存控制、请求幂等、异步结算与故障恢复，并做了性能测试和优化。
+高并发营销权益发放与异步履约引擎。基于 Java、Spring Boot、Redis、RocketMQ 与 MySQL 单库 6 表，热路径采用动态攒批与 Redis 分片单 Lua（含 WAL）完成幂等、配额与库存原子扣减，后台经 RocketMQ 微批异步落库与批量履约，并完成双 1 刷盘隔离压测（~10k RPS、41 万笔零偏差对账）与 Redis Sentinel 主节点强杀故障转移演练。
 
 ## Open Source Contributions
 
